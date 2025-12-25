@@ -1,12 +1,105 @@
-# React + Vite
+# Feature Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React project created to practice and master **React Hooks** and **useState** state management.
 
-Currently, two official plugins are available:
+## 🎯 Project Purpose
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project serves as a learning playground for understanding:
+- **useState Hook**: Managing component-level state
+- **State Updates**: How React handles state changes and re-renders
+- **Event Handling**: Responding to user interactions
+- **Component Composition**: Building reusable components with proper state management
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development Server
+
+```bash
+npm run dev
+```
+
+The application will run on `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+```
+FeatureDashboard/
+├── src/
+│   ├── Components/
+│   │   ├── FeatureDashboard.jsx    # Main component with state management
+│   │   └── style/                   # Component styling
+│   ├── App.jsx                      # Root application component
+│   ├── App.css                      # Global styles
+│   ├── main.jsx                     # Application entry point
+│   └── index.css                    # Base styles
+├── index.html                       # HTML template
+├── package.json                     # Dependencies and scripts
+├── vite.config.js                   # Vite configuration
+└── eslint.config.js                 # Linting rules
+```
+
+## 📚 Learning Concepts
+
+### useState Hook
+The `useState` hook allows functional components to have state. It returns an array with two elements:
+- Current state value
+- Function to update that state value
+
+Example:
+```javascript
+const [count, setCount] = useState(0);
+```
+
+### Key Takeaways
+- State updates trigger component re-renders
+- Each component instance has its own state
+- State should be immutable (don't modify it directly)
+- Use functional updates for dependent state changes
+
+## 🛠 Tech Stack
+
+- **React**: UI library with hooks support
+- **Vite**: Fast build tool and dev server
+- **CSS**: Styling (can be enhanced with Tailwind CSS)
+- **ESLint**: Code quality and best practices
+
+## ✨ Features
+
+- Interactive dashboard demonstrating state management
+- Multiple state variables for different features
+- Event handlers showcasing state updates
+- Component re-rendering on state changes
+
+## 📝 Notes
+
+This project is specifically designed for learning purposes. It demonstrates best practices for:
+- Writing functional components with hooks
+- Managing component state efficiently
+- Organizing components and styling
+- Building interactive user interfaces
+
+## 🔗 Resources
+
+- [React Hooks Documentation](https://react.dev/reference/react/hooks)
+- [useState API Reference](https://react.dev/reference/react/useState)
+- [Vite Documentation](https://vitejs.dev/)
+
+---
+
+**Created for**: React Hooks & useState Learning Practice
